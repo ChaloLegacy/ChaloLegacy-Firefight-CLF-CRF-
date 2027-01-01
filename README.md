@@ -2,7 +2,7 @@
 Chicken gun private server. Nothing more
 
 
-Promocodes (TEST, WILL BE DELETED IN RELEASE):
+Promocodes (TEST, WILL BE DELETED IN RELEASE):  
 CHALO25  
 ROOSTER  
 GITHUB  
